@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" role="img" aria-label="Placeholder Sertifikat LDKO">
+  <rect width="800" height="560" fill="#f8fafc"/>
+  <rect x="24" y="24" width="752" height="512" rx="12" fill="#ffffff" stroke="#0ea5e9" stroke-width="4"/>
+  <rect x="38" y="38" width="724" height="484" rx="8" fill="none" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="8 6"/>
+  <text x="400" y="105" text-anchor="middle" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#0284c7" letter-spacing="3">SERTIFIKAT PENGHARGAAN (PLACEHOLDER)</text>
+  <text x="400" y="160" text-anchor="middle" font-family="system-ui, sans-serif" font-size="34" font-weight="800" fill="#0f172a">Latihan Dasar Kepemimpinan OSIS</text>
+  <text x="400" y="198" text-anchor="middle" font-family="system-ui, sans-serif" font-size="22" font-weight="700" fill="#475569">(LDKO) — OSIS SMPN 16 Depok</text>
+  <line x1="220" y1="230" x2="580" y2="230" stroke="#e2e8f0" stroke-width="2"/>
+  <text x="400" y="275" text-anchor="middle" font-family="system-ui, sans-serif" font-size="16" fill="#64748b">Diberikan kepada:</text>
+  <text x="400" y="325" text-anchor="middle" font-family="system-ui, sans-serif" font-size="32" font-weight="800" fill="#1e293b">Muhammad Rizqi</text>
+  <text x="400" y="385" text-anchor="middle" font-family="system-ui, sans-serif" font-size="15" fill="#475569">Ganti file ini dengan foto (.jpg/.png) atau file .pdf sertifikat LDKO asli</text>
+  <text x="400" y="410" text-anchor="middle" font-family="monospace" font-size="14" fill="#0284c7">assets/certificates/ &amp; update path di js/data.js</text>
+  <rect x="315" y="450" width="170" height="36" rx="18" fill="#e0f2fe"/>
+  <text x="400" y="473" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#0369a1">OSIS SMPN 16 DEPOK</text>
+</svg>

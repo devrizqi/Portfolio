@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portofolio resmi Muhammad Rizqi — Siswa SMPN 16 Depok, Humas OSIS, Public Speaker / MC, dan Web Developer muda." />
+  <title>Muhammad Rizqi — Portfolio</title>
+
+  <!-- Google Fonts: Plus Jakarta Sans & JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- ================= NAVBAR ================= -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#hero" class="brand">
+        <span class="brand-dot"></span>
+        <span id="nav-brand-name">Muhammad Rizqi</span>
+      </a>
+
+      <nav class="nav-links" id="nav-links" aria-label="Main navigation">
+        <a href="#about" data-i18n="nav.about">Tentang</a>
+        <a href="#experience" data-i18n="nav.experience">Pengalaman</a>
+        <a href="#certificates" data-i18n="nav.certificates">Sertifikat</a>
+        <a href="#skills" data-i18n="nav.skills">Skill</a>
+        <a href="#projects" data-i18n="nav.projects">Proyek</a>
+        <a href="#cv" data-i18n="nav.cv">CV</a>
+        <a href="#contact" data-i18n="nav.contact">Kontak</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" class="icon-btn" id="lang-toggle" aria-label="Switch language">
+          <span id="lang-label">ID</span>
+        </button>
+        <button type="button" class="icon-btn" id="theme-toggle" aria-label="Toggle dark or light mode">
+          <span id="theme-icon">🌙</span>
+        </button>
+        <button type="button" class="icon-btn mobile-menu-btn" id="mobile-menu-btn" aria-label="Toggle menu">
+          ☰
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ================= HERO ================= -->
+    <section id="hero" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <p class="hero-greeting" id="hero-greeting">Halo, saya</p>
+          <h1 class="hero-title" id="hero-name">Muhammad Rizqi</h1>
+          <p class="hero-role" id="hero-role"></p>
+          <p class="hero-headline" id="hero-headline"></p>
+          <blockquote class="hero-motto" id="hero-motto"></blockquote>
+
+          <div class="hero-cta">
+            <a href="#" id="hero-download-cv" class="btn btn-primary" download>
+              <span data-i18n="hero.downloadCv">Unduh CV</span>
+            </a>
+            <button type="button" id="hero-preview-cv" class="btn btn-secondary">
+              <span data-i18n="hero.previewCv">Pratinjau CV</span>
+            </button>
+            <a href="#projects" class="btn btn-ghost">
+              <span data-i18n="hero.viewWork">Lihat Portofolio</span> →
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="avatar-card">
+            <img id="hero-avatar" src="assets/images/avatar-placeholder.svg" alt="Foto Profil Muhammad Rizqi" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= ABOUT & EDUCATION ================= -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2 data-i18n="sections.aboutTitle">Tentang Saya & Pendidikan</h2>
+          <p data-i18n="sections.aboutSubtitle"></p>
+        </div>
+
+        <div class="about-grid">
+          <div class="card about-bio">
+            <div id="about-paragraphs"></div>
+            <div class="quick-facts" id="quick-facts"></div>
+          </div>
+
+          <div class="card">
+            <h3 class="card-heading" data-i18n="sections.eduTitle">Riwayat Pendidikan</h3>
+            <div class="timeline" id="education-list"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= EXPERIENCE & ACHIEVEMENTS ================= -->
+    <section id="experience" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <h2 data-i18n="sections.expTitle">Pengalaman & Prestasi</h2>
+          <p data-i18n="sections.expSubtitle"></p>
+        </div>
+
+        <div class="two-col-grid">
+          <div>
+            <h3 class="sub-heading" data-i18n="sections.orgHeading">Organisasi & Public Speaking</h3>
+            <div class="stack-list" id="experience-list"></div>
+          </div>
+
+          <div>
+            <h3 class="sub-heading" data-i18n="sections.achHeading">Prestasi Lomba</h3>
+            <div class="stack-list" id="achievement-list"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CERTIFICATES ================= -->
+    <section id="certificates" class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2 data-i18n="sections.certTitle">Sertifikat</h2>
+          <p data-i18n="sections.certSubtitle"></p>
+        </div>
+
+        <div class="cards-grid" id="certificates-list"></div>
+      </div>
+    </section>
+
+    <!-- ================= SKILLS ================= -->
+    <section id="skills" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <h2 data-i18n="sections.skillsTitle">Keahlian & Teknologi</h2>
+          <p data-i18n="sections.skillsSubtitle"></p>
+        </div>
+
+        <div class="two-col-grid">
+          <div class="card">
+            <h3 class="card-heading" data-i18n="sections.techHeading">Web Development & Tools</h3>
+            <div class="skills-grid" id="tech-skills-list"></div>
+          </div>
+
+          <div class="card">
+            <h3 class="card-heading" data-i18n="sections.softHeading">Public Speaking & Organisasi</h3>
+            <div class="stack-list" id="soft-skills-list"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= PROJECTS ================= -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2 data-i18n="sections.projectsTitle">Proyek</h2>
+          <p data-i18n="sections.projectsSubtitle"></p>
+        </div>
+
+        <div class="cards-grid" id="projects-list"></div>
+      </div>
+    </section>
+
+    <!-- ================= CV SECTION ================= -->
+    <section id="cv" class="section section-alt">
+      <div class="container">
+        <div class="cv-banner card">
+          <div>
+            <h2 data-i18n="sections.cvTitle">Curriculum Vitae (CV)</h2>
+            <p data-i18n="sections.cvSubtitle"></p>
+          </div>
+          <div class="cv-banner-actions">
+            <a href="#" id="cv-download-btn" class="btn btn-primary" download>
+              <span data-i18n="sections.cvDownloadBtn">Download CV (PDF)</span>
+            </a>
+            <button type="button" id="cv-preview-btn" class="btn btn-secondary">
+              <span data-i18n="sections.cvPreviewBtn">Buka Pratinjau & Print PDF</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CONTACT ================= -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2 data-i18n="sections.contactTitle">Mari Terhubung</h2>
+          <p data-i18n="sections.contactSubtitle"></p>
+        </div>
+
+        <div class="contact-card card">
+          <div class="contact-items">
+            <div class="contact-item">
+              <span class="contact-label">Email</span>
+              <a id="contact-email" href="mailto:m.rizqi250813@gmail.com" class="contact-value">m.rizqi250813@gmail.com</a>
+            </div>
+            <div class="contact-item">
+              <span class="contact-label">GitHub</span>
+              <a id="contact-github" href="https://github.com/" target="_blank" rel="noopener noreferrer" class="contact-value">Muhammad Rizqi</a>
+            </div>
+          </div>
+
+          <div class="contact-actions">
+            <button type="button" id="copy-email-btn" class="btn btn-primary">
+              <span data-i18n="sections.copyEmailBtn">Salin Email</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>© <span id="footer-year">2026</span> <strong id="footer-name">Muhammad Rizqi</strong></p>
+      <p class="footer-note" data-i18n="sections.footerNote"></p>
+    </div>
+  </footer>
+
+  <!-- ================= CERTIFICATE VIEWER MODAL ================= -->
+  <div class="modal-backdrop" id="cert-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="cert-modal-title">
+    <div class="modal-dialog modal-lg">
+      <div class="modal-header">
+        <div>
+          <h3 id="cert-modal-title">Sertifikat</h3>
+          <p id="cert-modal-subtitle" class="modal-subtitle"></p>
+        </div>
+        <button type="button" class="icon-btn" id="cert-modal-close" aria-label="Close">✕</button>
+      </div>
+      <div class="modal-body cert-viewer-body" id="cert-viewer-container"></div>
+      <div class="modal-footer">
+        <a id="cert-open-tab" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-secondary" data-i18n="sections.openTab">Buka di Tab Baru</a>
+        <a id="cert-download-link" href="#" download class="btn btn-primary" data-i18n="sections.downloadFile">Unduh File</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= CV PREVIEW MODAL ================= -->
+  <div class="modal-backdrop" id="cv-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="cv-modal-title">
+    <div class="modal-dialog modal-lg">
+      <div class="modal-header no-print">
+        <h3 id="cv-modal-title">Curriculum Vitae — Muhammad Rizqi</h3>
+        <button type="button" class="icon-btn" id="cv-modal-close" aria-label="Close">✕</button>
+      </div>
+      <div class="modal-body">
+        <article class="cv-sheet" id="cv-sheet-content"></article>
+      </div>
+      <div class="modal-footer no-print">
+        <button type="button" class="btn btn-secondary" id="cv-modal-close-btn" data-i18n="sections.close">Tutup</button>
+        <button type="button" class="btn btn-primary" id="cv-print-btn" data-i18n="sections.printPdf">Print / Save as PDF</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
